@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  background-color: #0B1220;
+  color: #E7EEF7;
+}
+
+body {
+  font-feature-settings: "ss01" on, "ss02" on;
+}
+
+::selection {
+  background: #5EEAD4;
+  color: #0B1220;
+}
+
+/* Visible keyboard focus ring, consistent across the site */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #5EEAD4;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.panel-border {
+  border: 1px solid #22314A;
+}
+
+.label-eyebrow {
+  font-family: var(--font-mono);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  color: #8C9BB5;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #22314A transparent;
+}
