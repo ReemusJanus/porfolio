@@ -3,7 +3,7 @@ import { experience } from "@/app/data";
 export default function Experience() {
   return (
     <section id="experience" className="border-t border-line bg-panel/40 py-20">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="section-reveal mx-auto max-w-6xl px-6">
         <div className="mb-12">
           <div className="label-eyebrow text-signal">01 — log</div>
           <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight">
@@ -13,8 +13,8 @@ export default function Experience() {
 
         <div className="relative border-l border-line pl-8 sm:pl-10">
           {experience.map((job, idx) => (
-            <div key={job.company} className="relative pb-14 last:pb-0">
-              <div className="absolute -left-[41px] top-1 flex h-5 w-5 items-center justify-center rounded-full border border-signal bg-base sm:-left-[49px]">
+            <div key={job.company} className="group relative pb-14 last:pb-0">
+              <div className="absolute -left-[41px] top-1 flex h-5 w-5 items-center justify-center rounded-full border border-signal bg-base transition-shadow duration-300 group-hover:shadow-[0_0_20px_3px_rgba(94,234,212,0.22)] sm:-left-[49px]">
                 <span className="h-1.5 w-1.5 rounded-full bg-signal" />
               </div>
 

@@ -3,7 +3,7 @@ import { projects } from "@/app/data";
 export default function Projects() {
   return (
     <section id="projects" className="border-t border-line bg-base py-20">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="section-reveal mx-auto max-w-6xl px-6">
         <div className="mb-12">
           <div className="label-eyebrow text-signal">03 — builds</div>
           <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight">
@@ -15,7 +15,7 @@ export default function Projects() {
           {projects.map((p) => (
             <div
               key={p.name}
-              className="flex flex-col rounded border border-line bg-panel p-6 transition-colors hover:border-signal/50"
+              className="glass-card flex flex-col rounded-xl p-6"
             >
               <div className="label-eyebrow text-faint">{p.tag}</div>
               <h3 className="mt-2 font-display text-lg font-semibold text-ink">{p.name}</h3>

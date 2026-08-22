@@ -23,7 +23,7 @@ export default function Nav() {
   return (
     <header
       className={`sticky top-0 z-50 border-b transition-colors ${
-        scrolled ? "bg-base/90 backdrop-blur border-line" : "bg-transparent border-transparent"
+        scrolled ? "bg-base/65 backdrop-blur-xl border-white/10 shadow-lg shadow-black/10" : "bg-transparent border-transparent"
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
@@ -40,7 +40,7 @@ export default function Nav() {
         </nav>
         <a
           href="#contact"
-          className="rounded border border-line px-3 py-1.5 font-mono text-xs text-ink transition-colors hover:border-signal hover:text-signal"
+          className="rounded border border-white/15 bg-white/[0.04] px-3 py-1.5 font-mono text-xs text-ink backdrop-blur transition-all hover:-translate-y-0.5 hover:border-signal hover:bg-signal/10 hover:text-signal"
         >
           get in touch
         </a>

@@ -52,6 +52,8 @@ export default function Hero() {
 
   return (
     <section id="top" className="relative overflow-hidden bg-grid bg-grid-cell pt-20 sm:pt-28">
+      <div className="ambient-orb -left-28 top-24 h-72 w-72 bg-signal" aria-hidden />
+      <div className="ambient-orb -right-32 top-10 h-96 w-96 bg-blue-500 [animation-delay:-4s]" aria-hidden />
       <div
         className="pointer-events-none absolute inset-0"
         style={{
@@ -95,21 +97,21 @@ export default function Hero() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a
                 href="#contact"
-                className="rounded bg-signal px-5 py-2.5 font-mono text-sm font-medium text-base transition-transform hover:-translate-y-0.5"
+                className="rounded bg-signal px-5 py-2.5 font-mono text-sm font-medium text-base shadow-lg shadow-signal/10 transition-all hover:-translate-y-1 hover:shadow-signal/25"
               >
                 deploy a conversation →
               </a>
               <a
                 href="#experience"
-                className="rounded border border-line px-5 py-2.5 font-mono text-sm text-ink transition-colors hover:border-signal hover:text-signal"
+                className="rounded border border-white/15 bg-white/[0.035] px-5 py-2.5 font-mono text-sm text-ink backdrop-blur transition-all hover:-translate-y-1 hover:border-signal hover:bg-signal/10 hover:text-signal"
               >
                 view experience log
               </a>
             </div>
 
-            <div className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded border border-line bg-line sm:grid-cols-4">
+            <div className="glass-panel mt-10 grid grid-cols-2 gap-px overflow-hidden rounded sm:grid-cols-4">
               {stats.map((s) => (
-                <div key={s.label} className="bg-panel px-4 py-4">
+                <div key={s.label} className="bg-base/35 px-4 py-4 transition-colors hover:bg-signal/[0.07]">
                   <div className="font-display text-2xl font-semibold text-signal">{s.value}</div>
                   <div className="mt-1 font-mono text-[10px] uppercase tracking-widest text-faint">
                     {s.label}
@@ -124,7 +126,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="rounded-lg border border-line bg-panel/80 shadow-2xl shadow-black/40 backdrop-blur"
+            className="glass-panel rounded-xl shadow-2xl shadow-black/40"
           >
             <div className="flex items-center gap-1.5 border-b border-line px-4 py-3">
               <span className="h-2.5 w-2.5 rounded-full bg-crit/70" />

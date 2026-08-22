@@ -3,8 +3,8 @@ import { profile } from "@/app/data";
 export default function Contact() {
   return (
     <section id="contact" className="border-t border-line bg-base py-24">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="rounded-lg border border-line bg-panel p-10 text-center sm:p-16">
+      <div className="section-reveal mx-auto max-w-6xl px-6">
+        <div className="glass-panel rounded-2xl p-10 text-center sm:p-16">
           <div className="label-eyebrow text-signal">06 — connect</div>
           <h2 className="mx-auto mt-3 max-w-xl font-display text-3xl font-semibold tracking-tight sm:text-4xl">
             Let&apos;s ship something reliable together.
@@ -17,13 +17,13 @@ export default function Contact() {
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a
               href={`mailto:${profile.email}`}
-              className="w-full rounded bg-signal px-6 py-3 font-mono text-sm font-medium text-base transition-transform hover:-translate-y-0.5 sm:w-auto"
+              className="w-full rounded bg-signal px-6 py-3 font-mono text-sm font-medium text-base shadow-lg shadow-signal/10 transition-all hover:-translate-y-1 hover:shadow-signal/25 sm:w-auto"
             >
               {profile.email}
             </a>
             <a
               href={`tel:${profile.phone.replace(/\s+/g, "")}`}
-              className="w-full rounded border border-line px-6 py-3 font-mono text-sm text-ink transition-colors hover:border-signal hover:text-signal sm:w-auto"
+              className="w-full rounded border border-white/15 bg-white/[0.035] px-6 py-3 font-mono text-sm text-ink backdrop-blur transition-all hover:-translate-y-1 hover:border-signal hover:bg-signal/10 hover:text-signal sm:w-auto"
             >
               {profile.phone}
             </a>
