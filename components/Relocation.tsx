@@ -7,7 +7,7 @@ export default function Relocation() {
     <section id="relocation" className="border-t border-line bg-surface/30 py-28 sm:py-36">
       <div className="container-luxe">
         <SectionHeading
-          index="IV."
+          index="V."
           eyebrow="Global mobility"
           title={
             <>

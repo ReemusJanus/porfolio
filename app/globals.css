@@ -129,3 +129,7 @@ summary:focus-visible,
 @media print {
   .js .reveal:not(.is-in) { opacity: 1 !important; transform: none !important; }
 }
+
+/* Moving dashes on the GitOps diagram arrows */
+.flow-dash { stroke-dasharray: 6 6; animation: dash 1.2s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -24; } }

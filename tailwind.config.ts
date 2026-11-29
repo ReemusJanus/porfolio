@@ -41,6 +41,10 @@ const config: Config = {
           "0%": { backgroundPosition: "-200% 0" },
           "100%": { backgroundPosition: "200% 0" },
         },
+        flow: {
+          "0%": { transform: "translateX(-100%)" },
+          "100%": { transform: "translateX(300%)" },
+        },
         dash: {
           to: { strokeDashoffset: "-24" },
         },
@@ -50,6 +54,7 @@ const config: Config = {
         pulseDot: "pulseDot 2.4s ease-in-out infinite",
         shimmer: "shimmer 6s linear infinite",
         dash: "dash 1.2s linear infinite",
+        flow: "flow 3.2s cubic-bezier(0.45, 0, 0.55, 1) infinite",
       },
     },
   },

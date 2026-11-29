@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import Metrics from "@/components/Metrics";
 import Experience from "@/components/Experience";
 import Work from "@/components/Work";
+import Pipeline from "@/components/Pipeline";
 import Expertise from "@/components/Expertise";
 import Relocation from "@/components/Relocation";
 import Education from "@/components/Education";
@@ -18,6 +19,7 @@ export default function Home() {
         <Metrics />
         <Experience />
         <Work />
+        <Pipeline />
         <Expertise />
         <Relocation />
         <Education />

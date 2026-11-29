@@ -7,7 +7,7 @@ export default function Education() {
     <section id="education" className="py-28 sm:py-36">
       <div className="container-luxe">
         <SectionHeading
-          index="V."
+          index="VI."
           eyebrow="Education & credentials"
           title={
             <>

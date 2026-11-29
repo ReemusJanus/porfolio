@@ -7,7 +7,7 @@ export default function Expertise() {
     <section id="expertise" className="py-28 sm:py-36">
       <div className="container-luxe">
         <SectionHeading
-          index="III."
+          index="IV."
           eyebrow="Expertise"
           title={
             <>

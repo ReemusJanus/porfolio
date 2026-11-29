@@ -7,6 +7,7 @@ import CvMenu from "./CvMenu";
 const links = [
   { href: "#experience", label: "Experience" },
   { href: "#work", label: "Work" },
+  { href: "#pipeline", label: "CI/CD" },
   { href: "#expertise", label: "Expertise" },
   { href: "#relocation", label: "Relocation" },
   { href: "#contact", label: "Contact" },

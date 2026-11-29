@@ -15,7 +15,7 @@ export default function Contact() {
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-[-40%] mx-auto h-[700px] w-[1100px] rounded-full bg-[radial-gradient(closest-side,rgba(110,168,254,0.16),transparent)]" />
       <div className="container-luxe relative">
         <Reveal>
-          <span className="eyebrow">VI. Contact</span>
+          <span className="eyebrow">VII. Contact</span>
           <h2 className="mt-8 max-w-5xl font-serif text-[3.2rem] leading-[0.98] tracking-[-0.02em] text-ink sm:text-[5.5rem]">
             Let&apos;s talk about <em className="metal-text animate-shimmer">your platform.</em>
           </h2>
