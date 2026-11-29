@@ -11,7 +11,7 @@ export default function Relocation() {
           eyebrow="Global mobility"
           title={
             <>
-              Ready to relocate. <em className="text-gold">Ready to start.</em>
+              Ready to relocate. <em className="metal-text pr-1">Ready to start.</em>
             </>
           }
           intro="I am actively pursuing roles in the European Union, the GCC, Singapore and Malaysia. Here is what hiring teams usually need to know up front."

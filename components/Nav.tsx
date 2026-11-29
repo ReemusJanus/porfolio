@@ -31,7 +31,7 @@ export default function Nav() {
     >
       <div className="container-luxe flex h-[72px] items-center justify-between">
         <a href="#top" className="group flex items-center gap-3" aria-label="Reemus Janus J, back to top">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full border border-gold/40 font-serif text-[15px] text-goldlight transition-colors group-hover:border-gold">
+          <span className="flex h-9 w-9 items-center justify-center rounded-full border border-accent/40 font-serif text-[15px] text-accentlight transition-colors group-hover:border-accent">
             RJ
           </span>
           <span className="hidden text-[13px] tracking-wide text-muted sm:block">
@@ -41,7 +41,7 @@ export default function Nav() {
 
         <nav className="hidden items-center gap-9 lg:flex" aria-label="Primary">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="text-[13px] tracking-wide text-muted transition-colors duration-300 hover:text-goldlight">
+            <a key={l.href} href={l.href} className="text-[13px] tracking-wide text-muted transition-colors duration-300 hover:text-accentlight">
               {l.label}
             </a>
           ))}

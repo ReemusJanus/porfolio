@@ -14,7 +14,7 @@ export default function SectionHeading({
   return (
     <Reveal className="mb-14 grid gap-6 border-t border-line pt-8 lg:mb-20 lg:grid-cols-[220px_1fr] lg:gap-10">
       <div className="flex items-baseline gap-4">
-        <span className="font-serif text-2xl italic text-gold">{index}</span>
+        <span className="font-serif text-2xl italic text-sky">{index}</span>
         <span className="eyebrow">{eyebrow}</span>
       </div>
       <div>

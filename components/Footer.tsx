@@ -11,7 +11,7 @@ export default function Footer() {
           <span className="h-1.5 w-1.5 rounded-full bg-live animate-pulseDot" aria-hidden />
           Available · {profile.notice} notice · {profile.timezone}
         </span>
-        <a href="#top" className="no-print transition-colors hover:text-goldlight">Back to top ↑</a>
+        <a href="#top" className="no-print transition-colors hover:text-accentlight">Back to top ↑</a>
       </div>
     </footer>
   );

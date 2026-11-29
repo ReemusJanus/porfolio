@@ -6,10 +6,10 @@ function Node({ title, sub, accent = false }: { title: string; sub?: string; acc
   return (
     <div
       className={`rounded-xl border px-4 py-3 ${
-        accent ? "border-gold/40 bg-gold/[0.07]" : "border-line bg-white/[0.02]"
+        accent ? "border-accent/40 bg-accent/[0.07]" : "border-line bg-white/[0.02]"
       }`}
     >
-      <div className={`text-[13px] ${accent ? "text-goldlight" : "text-ink"}`}>{title}</div>
+      <div className={`text-[13px] ${accent ? "text-accentlight" : "text-ink"}`}>{title}</div>
       {sub && <div className="mt-0.5 font-mono text-[10px] leading-snug text-faint">{sub}</div>}
     </div>
   );
@@ -17,9 +17,9 @@ function Node({ title, sub, accent = false }: { title: string; sub?: string; acc
 
 function Arrow({ vertical = false }: { vertical?: boolean }) {
   return vertical ? (
-    <div aria-hidden className="mx-auto h-6 w-px bg-gradient-to-b from-gold/60 to-gold/10" />
+    <div aria-hidden className="mx-auto h-6 w-px bg-gradient-to-b from-accent/60 to-accent/10" />
   ) : (
-    <div aria-hidden className="hidden h-px flex-1 self-center bg-gradient-to-r from-gold/60 to-gold/10 md:block" />
+    <div aria-hidden className="hidden h-px flex-1 self-center bg-gradient-to-r from-accent/60 to-accent/10 md:block" />
   );
 }
 
@@ -28,7 +28,7 @@ function Architecture() {
     <figure className="card-luxe overflow-hidden" aria-label="Architecture of the Sodisys multi-tenant ERP platform">
       <div className="flex items-center justify-between border-b border-line px-6 py-4">
         <span className="font-mono text-[10px] uppercase tracking-luxe text-faint">Platform architecture</span>
-        <span className="font-mono text-[10px] uppercase tracking-luxe text-gold">AWS · High availability</span>
+        <span className="font-mono text-[10px] uppercase tracking-luxe text-accent">AWS · High availability</span>
       </div>
 
       <div className="space-y-5 p-6">
@@ -47,7 +47,7 @@ function Architecture() {
         <Arrow vertical />
 
         {/* Runtime lane */}
-        <div className="rounded-2xl border border-dashed border-gold/25 p-4">
+        <div className="rounded-2xl border border-dashed border-accent/25 p-4">
           <div className="mb-3 flex items-center justify-between">
             <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-faint">Runtime · VPC</span>
             <span className="font-mono text-[10px] text-faint">Terraform-provisioned</span>
@@ -57,9 +57,9 @@ function Architecture() {
               <Node title="Route 53 · TLS" />
               <Node title="Application LB" sub="public subnets" />
             </div>
-            <span aria-hidden className="hidden font-mono text-gold/60 md:block">→</span>
-            <div className="rounded-xl border border-gold/40 bg-gold/[0.05] p-3">
-              <div className="text-[13px] text-goldlight">Amazon EKS</div>
+            <span aria-hidden className="hidden font-mono text-accent/60 md:block">→</span>
+            <div className="rounded-xl border border-accent/40 bg-accent/[0.05] p-3">
+              <div className="text-[13px] text-accentlight">Amazon EKS</div>
               <div className="mt-2 grid grid-cols-2 gap-2">
                 <div className="rounded-lg border border-line bg-onyx/60 px-2.5 py-2 text-center">
                   <div className="font-serif text-2xl text-ink">11</div>
@@ -72,7 +72,7 @@ function Architecture() {
               </div>
               <div className="mt-2 font-mono text-[10px] text-faint">HPA · Cluster Autoscaler · private subnets</div>
             </div>
-            <span aria-hidden className="hidden font-mono text-gold/60 md:block">→</span>
+            <span aria-hidden className="hidden font-mono text-accent/60 md:block">→</span>
             <div className="space-y-2">
               <Node title="1,000+ RDS databases" sub="isolated per tenant" accent />
               <Node title="Secrets Manager · IAM" sub="least privilege" />
@@ -110,7 +110,7 @@ export default function Work() {
           eyebrow="Selected work"
           title={
             <>
-              Systems that run <em className="text-gold">quietly</em>, so the business doesn&apos;t notice them.
+              Systems that run <em className="metal-text pr-1">quietly</em>, so the business doesn&apos;t notice them.
             </>
           }
         />
@@ -145,7 +145,7 @@ export default function Work() {
                     ["−40%", "deploy time"],
                     ["−60%+", "critical vulns"],
                   ].map(([v, l]) => (
-                    <div key={l} className="border-l border-gold/30 pl-4">
+                    <div key={l} className="border-l border-accent/30 pl-4">
                       <div className="font-serif text-3xl text-ink">{v}</div>
                       <div className="mt-1 text-[12px] text-faint">{l}</div>
                     </div>
@@ -165,14 +165,14 @@ export default function Work() {
             <Reveal key={c.name} delay={i * 0.08} className="h-full">
               <article className="card-luxe card-luxe-hover flex h-full flex-col p-8">
                 <div className="flex items-baseline justify-between">
-                  <span className="font-serif text-4xl italic text-gold/80">{c.index}</span>
+                  <span className="font-serif text-4xl italic text-accent/80">{c.index}</span>
                   <span className="font-mono text-[10px] uppercase tracking-luxe text-faint">{c.kicker}</span>
                 </div>
                 <h3 className="mt-8 font-serif text-[1.75rem] leading-tight text-ink">{c.name}</h3>
                 <div className="mt-6 flex-1 space-y-4 text-[14px] font-light leading-relaxed text-muted">
                   <p><span className="text-ink">Problem.</span> {c.problem}</p>
                   <p><span className="text-ink">Approach.</span> {c.approach}</p>
-                  <p><span className="text-goldlight">Result.</span> {c.outcome}</p>
+                  <p><span className="text-accentlight">Result.</span> {c.outcome}</p>
                 </div>
                 <div className="mt-8 flex flex-wrap gap-2 border-t border-line pt-6">
                   {c.tech.map((t) => (

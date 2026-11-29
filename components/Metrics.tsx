@@ -15,7 +15,7 @@ export default function Metrics() {
           >
             <div className="font-serif text-5xl leading-none text-ink sm:text-6xl">
               {m.value}
-              <span className="text-gold">{m.suffix}</span>
+              <span className="text-sky">{m.suffix}</span>
             </div>
             <div className="mt-4 text-[14px] text-ink">{m.label}</div>
             <div className="mt-1 text-[12px] leading-relaxed text-faint">{m.detail}</div>
@@ -28,7 +28,7 @@ export default function Metrics() {
           {[...marquee, ...marquee].map((t, i) => (
             <span key={i} className="flex items-center gap-12 font-mono text-[12px] uppercase tracking-[0.2em] text-faint">
               {t}
-              <span className="text-gold/50">✦</span>
+              <span className="text-accent/50">✦</span>
             </span>
           ))}
         </div>

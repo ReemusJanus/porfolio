@@ -11,7 +11,7 @@ export default function Expertise() {
           eyebrow="Expertise"
           title={
             <>
-              A complete toolkit, used <em className="text-gold">in production</em>, not just in tutorials.
+              A complete toolkit, used <em className="metal-text pr-1">in production</em>, not just in tutorials.
             </>
           }
         />
@@ -22,14 +22,14 @@ export default function Expertise() {
               <div className="group h-full p-7 transition-colors duration-500 hover:bg-surface">
                 <div className="flex items-baseline justify-between">
                   <h3 className="font-serif text-2xl text-ink">{g.category}</h3>
-                  <span className="font-mono text-[10px] text-faint transition-colors group-hover:text-gold">
+                  <span className="font-mono text-[10px] text-faint transition-colors group-hover:text-accent">
                     {String(g.items.length).padStart(2, "0")}
                   </span>
                 </div>
                 <ul className="mt-6 space-y-2">
                   {g.items.map((s) => (
                     <li key={s} className="flex items-center gap-3 text-[14px] font-light text-muted">
-                      <span className="h-px w-3 bg-gold/40" aria-hidden />
+                      <span className="h-px w-3 bg-accent/40" aria-hidden />
                       {s}
                     </li>
                   ))}
@@ -47,7 +47,7 @@ export default function Expertise() {
             {principles.map((p, i) => (
               <Reveal key={p.title} delay={i * 0.06}>
                 <div className="border-t border-line pt-6">
-                  <div className="font-mono text-[11px] text-gold">0{i + 1}</div>
+                  <div className="font-mono text-[11px] text-sky">0{i + 1}</div>
                   <h3 className="mt-3 font-serif text-3xl text-ink">{p.title}</h3>
                   <p className="mt-3 max-w-md text-[15px] font-light leading-relaxed text-muted">{p.body}</p>
                 </div>

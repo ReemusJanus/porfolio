@@ -7,8 +7,8 @@ export default function Hero() {
     <section id="top" className="relative overflow-hidden pb-24 pt-36 sm:pt-44 lg:pb-32">
       {/* Ambient light */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute left-1/2 top-[-30%] h-[900px] w-[1200px] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(201,169,110,0.14),transparent)]" />
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(237,232,223,0.035)_1px,transparent_1px)] bg-[size:calc(100%/6)_100%] [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" />
+        <div className="absolute left-1/2 top-[-30%] h-[900px] w-[1200px] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(110,168,254,0.16),transparent)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(200,214,236,0.04)_1px,transparent_1px)] bg-[size:calc(100%/6)_100%] [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" />
       </div>
 
       <div className="container-luxe relative">
@@ -17,7 +17,7 @@ export default function Hero() {
             <span className="h-1.5 w-1.5 rounded-full bg-live animate-pulseDot" />
             Open to opportunities · 30-day notice
           </span>
-          <span className="inline-flex items-center rounded-full border border-gold/25 bg-gold/[0.06] px-4 py-1.5 text-[12px] text-goldlight">
+          <span className="inline-flex items-center rounded-full border border-accent/25 bg-accent/[0.06] px-4 py-1.5 text-[12px] text-accentlight">
             Relocating to EU · GCC · Singapore · Malaysia
           </span>
         </div>
@@ -32,7 +32,7 @@ export default function Hero() {
             >
               Reemus
               <br />
-              <span className="gold-text animate-shimmer italic">Janus J</span>
+              <span className="metal-text animate-shimmer italic">Janus J</span>
             </h1>
             <p style={{ animationDelay: "0.3s" }} className="rise mt-10 max-w-xl font-serif text-[1.7rem] leading-snug text-ink/90 sm:text-[2rem]">
               {profile.headline}
@@ -71,10 +71,10 @@ export default function Hero() {
                 </div>
               ))}
             </dl>
-            <div className="border-t border-line bg-gradient-to-r from-gold/[0.08] to-transparent px-7 py-5">
+            <div className="border-t border-line bg-gradient-to-r from-accent/[0.08] to-transparent px-7 py-5">
               <div className="flex flex-wrap gap-2">
                 {profile.focus.map((f) => (
-                  <span key={f} className="rounded-full border border-gold/25 px-3 py-1 font-mono text-[11px] text-goldlight">
+                  <span key={f} className="rounded-full border border-accent/25 px-3 py-1 font-mono text-[11px] text-accentlight">
                     {f}
                   </span>
                 ))}

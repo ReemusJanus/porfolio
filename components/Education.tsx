@@ -11,7 +11,7 @@ export default function Education() {
           eyebrow="Education & credentials"
           title={
             <>
-              A <em className="text-gold">Master&apos;s</em> in Computer Applications, backed by practice.
+              A <em className="metal-text pr-1">Master&apos;s</em> in Computer Applications, backed by practice.
             </>
           }
         />
@@ -21,17 +21,17 @@ export default function Education() {
               <article className="card-luxe h-full p-8">
                 <div className="font-mono text-[11px] uppercase tracking-luxe text-faint">{e.period}</div>
                 <h3 className="mt-6 font-serif text-[1.75rem] leading-tight text-ink">{e.degree}</h3>
-                <div className="mt-3 text-[14px] text-goldlight">{e.school}</div>
+                <div className="mt-3 text-[14px] text-accentlight">{e.school}</div>
                 <div className="mt-1 text-[13px] text-faint">{e.level}</div>
               </article>
             </Reveal>
           ))}
           {certifications.map((c) => (
             <Reveal key={c.name} delay={0.16} className="h-full">
-              <article className="card-luxe h-full border-gold/25 bg-gradient-to-br from-gold/[0.08] to-transparent p-8">
-                <div className="font-mono text-[11px] uppercase tracking-luxe text-gold">Certification</div>
+              <article className="card-luxe h-full border-accent/25 bg-gradient-to-br from-accent/[0.08] to-transparent p-8">
+                <div className="font-mono text-[11px] uppercase tracking-luxe text-accent">Certification</div>
                 <h3 className="mt-6 font-serif text-[1.75rem] leading-tight text-ink">{c.name}</h3>
-                <div className="mt-3 text-[14px] text-goldlight">{c.issuer}</div>
+                <div className="mt-3 text-[14px] text-accentlight">{c.issuer}</div>
               </article>
             </Reveal>
           ))}

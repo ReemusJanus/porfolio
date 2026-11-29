@@ -12,19 +12,19 @@ export default function Contact() {
 
   return (
     <section id="contact" className="relative overflow-hidden border-t border-line py-28 sm:py-40">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-[-40%] mx-auto h-[700px] w-[1100px] rounded-full bg-[radial-gradient(closest-side,rgba(201,169,110,0.13),transparent)]" />
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-[-40%] mx-auto h-[700px] w-[1100px] rounded-full bg-[radial-gradient(closest-side,rgba(110,168,254,0.16),transparent)]" />
       <div className="container-luxe relative">
         <Reveal>
           <span className="eyebrow">VI. Contact</span>
           <h2 className="mt-8 max-w-5xl font-serif text-[3.2rem] leading-[0.98] tracking-[-0.02em] text-ink sm:text-[5.5rem]">
-            Let&apos;s talk about <em className="gold-text animate-shimmer">your platform.</em>
+            Let&apos;s talk about <em className="metal-text animate-shimmer">your platform.</em>
           </h2>
           <p className="mt-8 max-w-xl text-[17px] font-light leading-relaxed text-muted">
             Hiring for DevOps, Cloud, Platform or SRE roles? Send me a message. I&apos;m based in India (IST), which overlaps
             well with European, Gulf and Asian working hours.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
-            <a href={rows[0].href} className="btn-gold">
+            <a href={rows[0].href} className="btn-accent">
               <Mail className="h-4 w-4" strokeWidth={1.6} />
               Start a conversation
             </a>
@@ -48,11 +48,11 @@ export default function Contact() {
                     <r.icon className="h-3.5 w-3.5" strokeWidth={1.6} />
                     {r.label}
                   </span>
-                  <span className="mt-3 block break-all text-[16px] text-ink transition-colors group-hover:text-goldlight">
+                  <span className="mt-3 block break-all text-[16px] text-ink transition-colors group-hover:text-accentlight">
                     {r.value}
                   </span>
                 </span>
-                <ArrowUpRight className="h-5 w-5 shrink-0 text-faint transition-all duration-500 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-gold" strokeWidth={1.4} />
+                <ArrowUpRight className="h-5 w-5 shrink-0 text-faint transition-all duration-500 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-accent" strokeWidth={1.4} />
               </a>
             ))}
           </div>

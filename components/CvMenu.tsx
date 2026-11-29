@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowDownToLine, ChevronDown } from "lucide-react";
 import { cvs } from "@/app/data";
 
-export default function CvMenu({ variant = "gold", align = "left" }: { variant?: "gold" | "ghost"; align?: "left" | "right" }) {
+export default function CvMenu({ variant = "accent", align = "left" }: { variant?: "accent" | "ghost"; align?: "left" | "right" }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -27,7 +27,7 @@ export default function CvMenu({ variant = "gold", align = "left" }: { variant?:
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => setOpen((o) => !o)}
-        className={variant === "gold" ? "btn-gold" : "btn-ghost"}
+        className={variant === "accent" ? "btn-accent" : "btn-ghost"}
       >
         <ArrowDownToLine className="h-4 w-4" strokeWidth={1.6} />
         Download CV
@@ -54,7 +54,7 @@ export default function CvMenu({ variant = "gold", align = "left" }: { variant?:
                 <span className="block text-sm text-ink">{cv.label}</span>
                 <span className="block text-xs text-faint">{cv.note}</span>
               </span>
-              <span className="font-mono text-[10px] text-faint transition-colors group-hover:text-gold">PDF ↓</span>
+              <span className="font-mono text-[10px] text-faint transition-colors group-hover:text-accent">PDF ↓</span>
             </a>
           ))}
         </div>
