@@ -1,55 +1,53 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
-  content: [
-    "./app/**/*.{ts,tsx}",
-    "./components/**/*.{ts,tsx}",
-  ],
+  content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
   theme: {
     extend: {
       colors: {
-        base: "#0B1220",
-        panel: "#111B2C",
-        panelhi: "#16223A",
-        line: "#22314A",
-        ink: "#E7EEF7",
-        muted: "#8C9BB5",
-        faint: "#5C6B85",
-        signal: "#5EEAD4",
-        signaldim: "#2D8F82",
-        warn: "#F5B544",
-        crit: "#F2735C",
+        onyx: "#0A0A0B",
+        surface: "#111113",
+        raised: "#17171A",
+        line: "rgba(237, 232, 223, 0.09)",
+        linestrong: "rgba(237, 232, 223, 0.16)",
+        ink: "#EDE8DF",
+        muted: "#A8A296",
+        faint: "#6F6A61",
+        gold: "#C9A96E",
+        goldlight: "#E6CFA0",
+        golddeep: "#8C7345",
+        live: "#7FD1A8",
       },
       fontFamily: {
-        display: ["var(--font-display)"],
-        body: ["var(--font-body)"],
-        mono: ["var(--font-mono)"],
+        serif: ["var(--font-serif)", "Georgia", "serif"],
+        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
-      backgroundImage: {
-        grid:
-          "linear-gradient(to right, rgba(148,163,184,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(148,163,184,0.06) 1px, transparent 1px)",
-      },
-      backgroundSize: {
-        "grid-cell": "40px 40px",
+      letterSpacing: {
+        luxe: "0.28em",
       },
       keyframes: {
-        blink: {
-          "0%, 100%": { opacity: "1" },
-          "50%": { opacity: "0" },
+        marquee: {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" },
         },
         pulseDot: {
           "0%, 100%": { opacity: "1", transform: "scale(1)" },
-          "50%": { opacity: "0.4", transform: "scale(0.85)" },
+          "50%": { opacity: "0.35", transform: "scale(0.8)" },
         },
-        rise: {
-          "0%": { opacity: "0", transform: "translateY(10px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
+        shimmer: {
+          "0%": { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
+        },
+        dash: {
+          to: { strokeDashoffset: "-24" },
         },
       },
       animation: {
-        blink: "blink 1.1s steps(2, start) infinite",
-        pulseDot: "pulseDot 2s ease-in-out infinite",
-        rise: "rise 0.6s ease-out forwards",
+        marquee: "marquee 60s linear infinite",
+        pulseDot: "pulseDot 2.4s ease-in-out infinite",
+        shimmer: "shimmer 6s linear infinite",
+        dash: "dash 1.2s linear infinite",
       },
     },
   },

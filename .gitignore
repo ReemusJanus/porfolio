@@ -7,3 +7,6 @@ npm-debug.log*
 *.p12
 *.key
 *.mobileprovision
+.next/
+.DS_Store
+.vercel

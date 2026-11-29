@@ -1,45 +1,63 @@
 import { experience } from "@/app/data";
+import Reveal from "./Reveal";
+import SectionHeading from "./SectionHeading";
 
 export default function Experience() {
   return (
-    <section id="experience" className="border-t border-line bg-panel/40 py-20">
-      <div className="section-reveal mx-auto max-w-6xl px-6">
-        <div className="mb-12">
-          <div className="label-eyebrow text-signal">01 — log</div>
-          <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight">
-            Experience log
-          </h2>
-        </div>
+    <section id="experience" className="py-28 sm:py-36">
+      <div className="container-luxe">
+        <SectionHeading
+          index="I."
+          eyebrow="Experience"
+          title={
+            <>
+              Four and a half years of <em className="text-gold">production</em> ownership.
+            </>
+          }
+          intro="From junior Linux and AWS administration to running a multi-tenant platform end to end: infrastructure, pipelines, security and on-call."
+        />
 
-        <div className="relative border-l border-line pl-8 sm:pl-10">
-          {experience.map((job, idx) => (
-            <div key={job.company} className="group relative pb-14 last:pb-0">
-              <div className="absolute -left-[41px] top-1 flex h-5 w-5 items-center justify-center rounded-full border border-signal bg-base transition-shadow duration-300 group-hover:shadow-[0_0_20px_3px_rgba(94,234,212,0.22)] sm:-left-[49px]">
-                <span className="h-1.5 w-1.5 rounded-full bg-signal" />
-              </div>
+        <div className="space-y-6">
+          {experience.map((job, i) => (
+            <Reveal key={job.company} delay={i * 0.05}>
+              <article className="card-luxe card-luxe-hover grid gap-10 p-8 sm:p-10 lg:grid-cols-[300px_1fr] lg:gap-14">
+                <header>
+                  <div className="font-mono text-[11px] uppercase tracking-luxe text-faint">{job.period}</div>
+                  <h3 className="mt-4 font-serif text-4xl leading-tight text-ink">{job.company}</h3>
+                  <div className="mt-2 text-[15px] text-goldlight">{job.role}</div>
+                  {i === 0 && (
+                    <span className="mt-5 inline-flex items-center gap-2 rounded-full border border-live/30 bg-live/[0.06] px-3 py-1 text-[11px] text-live">
+                      <span className="h-1.5 w-1.5 rounded-full bg-live animate-pulseDot" />
+                      Current role
+                    </span>
+                  )}
+                  <p className="mt-6 text-[13px] leading-relaxed text-faint">{job.context}</p>
+                  <div className="mt-6 flex flex-wrap gap-2">
+                    {job.highlights.map((h) => (
+                      <span key={h} className="rounded-full border border-gold/25 bg-gold/[0.05] px-3 py-1 text-[11px] text-goldlight">
+                        {h}
+                      </span>
+                    ))}
+                  </div>
+                </header>
 
-              <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                <h3 className="font-display text-xl font-semibold text-ink">
-                  {job.role} <span className="text-muted">· {job.company}</span>
-                </h3>
-                <span className="font-mono text-xs text-faint">{job.period}</span>
-              </div>
-
-              <ul className="space-y-2.5">
-                {job.points.map((point, i) => (
-                  <li key={i} className="flex gap-3 text-[14px] leading-relaxed text-muted">
-                    <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-signaldim" />
-                    <span>{point}</span>
-                  </li>
-                ))}
-              </ul>
-
-              {idx === 0 && (
-                <span className="mt-4 inline-block rounded-full border border-signal/40 bg-signal/10 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-signal">
-                  current
-                </span>
-              )}
-            </div>
+                <div>
+                  <ul className="space-y-4">
+                    {job.points.map((p, j) => (
+                      <li key={j} className="grid grid-cols-[28px_1fr] text-[15px] font-light leading-relaxed text-muted">
+                        <span className="pt-[3px] font-mono text-[10px] text-gold/70">{String(j + 1).padStart(2, "0")}</span>
+                        <span>{p}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-8 flex flex-wrap gap-2 border-t border-line pt-6">
+                    {job.stack.map((s) => (
+                      <span key={s} className="chip">{s}</span>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            </Reveal>
           ))}
         </div>
       </div>

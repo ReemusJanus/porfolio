@@ -1,42 +1,92 @@
-import type { Metadata } from "next";
-import { Space_Grotesk, IBM_Plex_Sans, JetBrains_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Instrument_Serif, Manrope, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { profile, siteUrl } from "./data";
 
-const display = Space_Grotesk({
+const serif = Instrument_Serif({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-display",
+  weight: ["400"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
   display: "swap",
 });
 
-const body = IBM_Plex_Sans({
+const sans = Manrope({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-body",
+  weight: ["300", "400", "500", "600"],
+  variable: "--font-sans",
   display: "swap",
 });
 
 const mono = JetBrains_Mono({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "500"],
   variable: "--font-mono",
   display: "swap",
 });
 
+const title = "Reemus Janus J | DevOps & Cloud Engineer (AWS · Kubernetes · Terraform)";
+const description =
+  "DevOps & Cloud Engineer with 4.5+ years running production AWS, Amazon EKS, Terraform and CI/CD for multi-tenant SaaS. Open to relocation to the EU, GCC, Singapore and Malaysia. 30-day notice.";
+
 export const metadata: Metadata = {
-  title: "Reemus Janus J — DevOps Engineer",
-  description:
-    "DevOps Engineer specializing in AWS infrastructure, CI/CD pipelines, Kubernetes, and observability.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  keywords: [
+    "DevOps Engineer", "Cloud Engineer", "Site Reliability", "AWS", "Amazon EKS", "Kubernetes",
+    "Terraform", "CI/CD", "DevSecOps", "Platform Engineer", "relocation", "EU Blue Card",
+    "UAE", "Dubai", "Saudi Arabia", "Singapore", "Malaysia",
+  ],
+  authors: [{ name: profile.name }],
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "profile",
+    url: siteUrl,
+    title,
+    description,
+    siteName: profile.name,
+    locale: "en_GB",
+  },
+  twitter: { card: "summary_large_image", title, description },
+  robots: { index: true, follow: true },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export const viewport: Viewport = {
+  themeColor: "#0A0A0B",
+  colorScheme: "dark",
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  jobTitle: profile.title,
+  url: siteUrl,
+  email: `mailto:${profile.email}`,
+  sameAs: [profile.linkedinUrl],
+  address: { "@type": "PostalAddress", addressCountry: "IN" },
+  worksFor: { "@type": "Organization", name: "Sodisys" },
+  alumniOf: [
+    { "@type": "CollegeOrUniversity", name: "Anna University" },
+    { "@type": "CollegeOrUniversity", name: "Manonmaniam Sundaranar University" },
+  ],
+  knowsAbout: ["AWS", "Amazon EKS", "Kubernetes", "Terraform", "CI/CD", "DevSecOps", "Prometheus", "Grafana", "Linux"],
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable} ${mono.variable}`}>
-      <body className="font-body bg-base text-ink antialiased">{children}</body>
+    <html lang="en" className={`${serif.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+      </head>
+      <body className="bg-onyx font-sans text-ink antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
