@@ -1,6 +1,7 @@
 import { ArrowUpRight, Mail } from "lucide-react";
 import { profile, glance } from "@/app/data";
 import CvMenu from "./CvMenu";
+import Globe from "./Globe";
 
 export default function Hero() {
   return (
@@ -54,10 +55,18 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Recruiter dossier */}
-          <aside style={{ animationDelay: "0.5s" }}
+          {/* 3D globe + recruiter dossier */}
+          <div style={{ animationDelay: "0.5s" }} className="rise relative">
+            <div className="float-3d pointer-events-none relative -mb-16 h-[320px] sm:h-[380px] lg:absolute lg:inset-x-0 lg:bottom-full lg:-mb-24 lg:h-[400px]">
+              <Globe className="h-full w-full" />
+              <span className="absolute bottom-20 left-0 font-mono text-[10px] uppercase tracking-[0.2em] text-faint sm:bottom-24 lg:bottom-28">
+                Relocation routes · from India
+              </span>
+            </div>
+          <aside
             aria-label="At a glance"
-            className="rise card-luxe overflow-hidden"
+            data-tilt="5"
+            className="card-luxe relative z-10 overflow-hidden bg-surface/80 backdrop-blur-md"
           >
             <div className="flex items-center justify-between border-b border-line px-7 py-5">
               <span className="eyebrow">At a glance</span>
@@ -81,6 +90,7 @@ export default function Hero() {
               </div>
             </div>
           </aside>
+          </div>
         </div>
       </div>
     </section>

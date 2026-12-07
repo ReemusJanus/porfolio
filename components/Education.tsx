@@ -18,7 +18,7 @@ export default function Education() {
         <div className="grid gap-6 lg:grid-cols-3">
           {education.map((e, i) => (
             <Reveal key={e.degree} delay={i * 0.08} className="h-full">
-              <article className="card-luxe h-full p-8">
+              <article data-tilt="7" className="card-luxe h-full p-8">
                 <div className="font-mono text-[11px] uppercase tracking-luxe text-faint">{e.period}</div>
                 <h3 className="mt-6 font-serif text-[1.75rem] leading-tight text-ink">{e.degree}</h3>
                 <div className="mt-3 text-[14px] text-accentlight">{e.school}</div>
@@ -28,7 +28,7 @@ export default function Education() {
           ))}
           {certifications.map((c) => (
             <Reveal key={c.name} delay={0.16} className="h-full">
-              <article className="card-luxe h-full border-accent/25 bg-gradient-to-br from-accent/[0.08] to-transparent p-8">
+              <article data-tilt="7" className="card-luxe h-full border-accent/25 bg-gradient-to-br from-accent/[0.08] to-transparent p-8">
                 <div className="font-mono text-[11px] uppercase tracking-luxe text-accent">Certification</div>
                 <h3 className="mt-6 font-serif text-[1.75rem] leading-tight text-ink">{c.name}</h3>
                 <div className="mt-3 text-[14px] text-accentlight">{c.issuer}</div>

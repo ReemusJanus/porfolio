@@ -25,7 +25,7 @@ function Arrow({ vertical = false }: { vertical?: boolean }) {
 
 function Architecture() {
   return (
-    <figure className="card-luxe overflow-hidden" aria-label="Architecture of the Sodisys multi-tenant ERP platform">
+    <figure data-tilt="4" className="card-luxe overflow-hidden" aria-label="Architecture of the Sodisys multi-tenant ERP platform">
       <div className="flex items-center justify-between border-b border-line px-6 py-4">
         <span className="font-mono text-[10px] uppercase tracking-luxe text-faint">Platform architecture</span>
         <span className="font-mono text-[10px] uppercase tracking-luxe text-accent">AWS · High availability</span>
@@ -163,9 +163,9 @@ export default function Work() {
         <div className="mt-24 grid gap-6 lg:grid-cols-3">
           {caseStudies.map((c, i) => (
             <Reveal key={c.name} delay={i * 0.08} className="h-full">
-              <article className="card-luxe card-luxe-hover flex h-full flex-col p-8">
+              <article data-tilt="7" className="card-luxe card-luxe-hover flex h-full flex-col p-8">
                 <div className="flex items-baseline justify-between">
-                  <span className="font-serif text-4xl italic text-accent/80">{c.index}</span>
+                  <span className="pop-3d font-serif text-4xl italic text-accent/80">{c.index}</span>
                   <span className="font-mono text-[10px] uppercase tracking-luxe text-faint">{c.kicker}</span>
                 </div>
                 <h3 className="mt-8 font-serif text-[1.75rem] leading-tight text-ink">{c.name}</h3>

@@ -33,9 +33,9 @@ function Track({ label }: { label: string }) {
 function StepCard({ s, i }: { s: Step; i: number }) {
   return (
     <Reveal delay={i * 0.06} className="h-full">
-      <article className="card-luxe card-luxe-hover relative flex h-full flex-col p-5">
+      <article data-tilt="9" className="card-luxe card-luxe-hover relative flex h-full flex-col p-5">
         <div className="flex items-center justify-between">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full border border-sky/40 bg-sky/[0.08] font-mono text-[11px] text-sky">
+          <span className="pop-3d flex h-9 w-9 items-center justify-center rounded-full border border-sky/40 bg-sky/[0.08] font-mono text-[11px] text-sky">
             {s.n}
           </span>
           {s.gate && (
@@ -44,7 +44,7 @@ function StepCard({ s, i }: { s: Step; i: number }) {
             </span>
           )}
         </div>
-        <h4 className="mt-5 font-serif text-[1.45rem] leading-tight text-ink">{s.title}</h4>
+        <h4 className="pop-3d-sm mt-5 font-serif text-[1.45rem] leading-tight text-ink">{s.title}</h4>
         <p className="mt-3 flex-1 text-[13px] font-light leading-relaxed text-muted">{s.body}</p>
         <div className="mt-5 flex flex-wrap gap-1.5">
           {s.tools.map((t) => (
@@ -60,7 +60,7 @@ function StepCard({ s, i }: { s: Step; i: number }) {
 
 function GitOpsLoop() {
   return (
-    <figure className="card-luxe overflow-hidden">
+    <figure data-tilt="3" className="card-luxe overflow-hidden">
       <div className="flex items-center justify-between border-b border-line px-6 py-4">
         <span className="font-mono text-[10px] uppercase tracking-luxe text-faint">GitOps reconciliation loop</span>
         <span className="font-mono text-[10px] uppercase tracking-luxe text-sky">Pull-based · Argo CD</span>

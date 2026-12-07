@@ -1,4 +1,5 @@
 import Nav from "@/components/Nav";
+import TiltLayer from "@/components/TiltLayer";
 import Hero from "@/components/Hero";
 import Metrics from "@/components/Metrics";
 import Experience from "@/components/Experience";
@@ -13,8 +14,9 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <>
+      <TiltLayer />
       <Nav />
-      <main>
+      <main className="overflow-x-clip">
         <Hero />
         <Metrics />
         <Experience />

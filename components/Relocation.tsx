@@ -20,7 +20,7 @@ export default function Relocation() {
         <div className="grid gap-6 md:grid-cols-2">
           {regions.map((r, i) => (
             <Reveal key={r.name} delay={(i % 2) * 0.08} className="h-full">
-              <article className="card-luxe card-luxe-hover h-full p-8 sm:p-10">
+              <article data-tilt="5" className="card-luxe card-luxe-hover h-full p-8 sm:p-10">
                 <div className="flex items-start justify-between gap-6">
                   <h3 className="font-serif text-4xl text-ink">{r.name}</h3>
                   <span className="mt-2 shrink-0 rounded-full border border-live/30 bg-live/[0.06] px-3 py-1 text-[11px] text-live">

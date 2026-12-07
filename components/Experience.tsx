@@ -20,7 +20,7 @@ export default function Experience() {
         <div className="space-y-6">
           {experience.map((job, i) => (
             <Reveal key={job.company} delay={i * 0.05}>
-              <article className="card-luxe card-luxe-hover grid gap-10 p-8 sm:p-10 lg:grid-cols-[300px_1fr] lg:gap-14">
+              <article data-tilt="3" className="card-luxe card-luxe-hover grid gap-10 p-8 sm:p-10 lg:grid-cols-[300px_1fr] lg:gap-14">
                 <header>
                   <div className="font-mono text-[11px] uppercase tracking-luxe text-faint">{job.period}</div>
                   <h3 className="mt-4 font-serif text-4xl leading-tight text-ink">{job.company}</h3>
