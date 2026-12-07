@@ -9,7 +9,7 @@ export default function Footer() {
         </span>
         <span className="flex items-center gap-2">
           <span className="h-1.5 w-1.5 rounded-full bg-live animate-pulseDot" aria-hidden />
-          Available · {profile.notice} notice · {profile.timezone}
+          Available from 2 January 2027 · {profile.timezone}
         </span>
         <a href="#top" className="no-print transition-colors hover:text-accentlight">Back to top ↑</a>
       </div>

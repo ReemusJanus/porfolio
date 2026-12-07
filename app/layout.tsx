@@ -27,7 +27,7 @@ const mono = JetBrains_Mono({
 
 const title = "Reemus Janus J | DevOps & Cloud Engineer (AWS · Kubernetes · Terraform)";
 const description =
-  "DevOps & Cloud Engineer with 4.5+ years running production AWS, Amazon EKS, Terraform and CI/CD for multi-tenant SaaS. Open to relocation to the EU, GCC, Singapore and Malaysia. 30-day notice.";
+  "DevOps & Cloud Engineer with 4.5+ years running production AWS, Amazon EKS, Terraform and CI/CD for multi-tenant SaaS. Open to relocation to the EU, GCC, Singapore and Malaysia. Available from 2 January 2027.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

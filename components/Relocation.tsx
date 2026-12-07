@@ -46,7 +46,7 @@ export default function Relocation() {
         <Reveal className="mt-6">
           <div className="card-luxe grid gap-6 p-8 sm:grid-cols-4 sm:p-10">
             {[
-              ["Notice period", profile.notice],
+              ["Available from", "2 January 2027"],
               ["Work authorisation", "Employer sponsorship required"],
               ["Based in", "India · " + profile.timezone],
               ["Experience", profile.experience],

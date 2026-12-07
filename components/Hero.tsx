@@ -15,7 +15,7 @@ export default function Hero() {
         <div style={{ animationDelay: "0s" }} className="rise mb-10 flex flex-wrap items-center gap-3">
           <span className="inline-flex items-center gap-2.5 rounded-full border border-line bg-white/[0.02] px-4 py-1.5 text-[12px] text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-live animate-pulseDot" />
-            Open to opportunities · 30-day notice
+            Open to opportunities · Available from 2 January 2027
           </span>
           <span className="inline-flex items-center rounded-full border border-accent/25 bg-accent/[0.06] px-4 py-1.5 text-[12px] text-accentlight">
             Relocating to EU · GCC · Singapore · Malaysia

@@ -15,7 +15,7 @@ export const profile = {
   linkedin: "linkedin.com/in/reemus-janus-j",
   linkedinUrl: "https://www.linkedin.com/in/reemus-janus-j",
   experience: "4.5+ years",
-  notice: "30 days",
+  notice: "Serving notice, available from 2 Jan 2027",
   workAuth: "Employer-sponsored visa / work permit required",
   headline: "I keep production platforms fast, secure and calm.",
   summary:
@@ -37,7 +37,7 @@ export const glance = [
   { k: "Based in", v: "India · IST (UTC+5:30)" },
   { k: "Relocation", v: "EU · GCC · Singapore · Malaysia" },
   { k: "Work authorisation", v: "Employer-sponsored visa required" },
-  { k: "Notice period", v: "30 days" },
+  { k: "Available from", v: "2 January 2027 (serving notice)" },
 ];
 
 export const metrics = [
@@ -59,7 +59,7 @@ export const regions: Region[] = [
     name: "European Union",
     places: "Germany · Netherlands · Ireland · Poland · Nordics & across the EU",
     permit: "EU Blue Card or national work permit, employer-sponsored",
-    overlap: "IST is 3h30–5h30 ahead of CET, so mornings in Europe are afternoons for me",
+    overlap: "IST is 3h30–4h30 ahead of CET, so mornings in Europe are afternoons for me",
   },
   {
     name: "GCC",
